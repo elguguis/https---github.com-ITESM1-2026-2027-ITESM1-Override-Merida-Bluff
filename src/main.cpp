@@ -162,7 +162,7 @@ lightning::Path my_path1 {{my_chassis.get_x(),
   pros::delay(100);
   gripper_pivot(90);
   pros::delay(100);
-  my_chassis.drive_distance(17_in,0_deg);
+  my_chassis.drive_distance(16_in,0_deg);
   pros::delay(670);
   Gripper.move_velocity(85);
   my_chassis.get_current_index();
